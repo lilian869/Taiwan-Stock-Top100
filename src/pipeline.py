@@ -32,7 +32,7 @@ def fetch_latest_complete_quotes(
     session_factory: Callable | None = None,
     universe_fetch: Callable | None = None,
 ) -> tuple[list[dict], list[dict], str]:
-    """Fetch both markets for one explicit date; fall back only to an earlier complete day."""
+    """Fetch both markets for the required date; never silently publish an older snapshot."""
     if max_lookback_days < 0:
         raise ValueError("max_lookback_days must be >= 0")
 
@@ -47,32 +47,33 @@ def fetch_latest_complete_quotes(
     session = session_factory()
     universe = universe_fetch(session)
 
-    for offset in range(max_lookback_days + 1):
-        trade_day = today - timedelta(days=offset)
-        if trade_day.weekday() >= 5:
-            continue
+    # A scheduled weekday run must publish that exact trading date. Falling
+    # back to an older date makes a stale website look successfully updated.
+    # Weekend invocations resolve to Friday; exchange holidays are deliberately
+    # fail-closed until an authoritative trading calendar is available.
+    trade_day = today
+    while trade_day.weekday() >= 5:
+        trade_day -= timedelta(days=1)
 
-        try:
-            raw_quotes = day_fetch(session, trade_day)
-            eligible_quotes = filter_quotes_by_universe(raw_quotes, universe)
-            listed_count = sum(row.get("market") == "上市" for row in eligible_quotes)
-            otc_count = sum(row.get("market") == "上櫃" for row in eligible_quotes)
-            if listed_count < MIN_LISTED_QUOTES or otc_count < MIN_OTC_QUOTES:
-                raise ValueError(
-                    f"incomplete market coverage: listed={listed_count}, OTC={otc_count}"
-                )
-            print(
-                f"[OK] complete dated snapshot={trade_day.isoformat()}; "
-                f"listed={listed_count}; OTC={otc_count}; eligible={len(eligible_quotes)}"
+    try:
+        raw_quotes = day_fetch(session, trade_day)
+        eligible_quotes = filter_quotes_by_universe(raw_quotes, universe)
+        listed_count = sum(row.get("market") == "上市" for row in eligible_quotes)
+        otc_count = sum(row.get("market") == "上櫃" for row in eligible_quotes)
+        if listed_count < MIN_LISTED_QUOTES or otc_count < MIN_OTC_QUOTES:
+            raise ValueError(
+                f"incomplete market coverage: listed={listed_count}, OTC={otc_count}"
             )
-            return raw_quotes, eligible_quotes, trade_day.isoformat()
-        except Exception as exc:
-            print(f"[WARN] {trade_day.isoformat()} unavailable/incomplete: {exc}")
-
-    raise RuntimeError(
-        f"No complete TWSE+TPEx snapshot found in the last "
-        f"{max_lookback_days + 1} calendar days; refusing to publish."
-    )
+        print(
+            f"[OK] complete dated snapshot={trade_day.isoformat()}; "
+            f"listed={listed_count}; OTC={otc_count}; eligible={len(eligible_quotes)}"
+        )
+        return raw_quotes, eligible_quotes, trade_day.isoformat()
+    except Exception as exc:
+        raise RuntimeError(
+            f"Required snapshot {trade_day.isoformat()} is unavailable/incomplete; "
+            "refusing to publish stale data."
+        ) from exc
 
 
 def load_history() -> dict[str, list[dict]]:
