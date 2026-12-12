@@ -16,6 +16,8 @@ on:
   schedule:
     - cron: "0 10 * * 1-5"
     - cron: "30 10 * * 1-5"
+    - cron: "0 11 * * 1-5"
+    - cron: "30 11 * * 1-5"
   # Manual recovery trigger added 2026-11-17 after checking the missed daily run.
   workflow_dispatch:
   # Manual recovery: a workflow-file commit on main also triggers this legacy pipeline.
