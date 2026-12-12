@@ -105,7 +105,7 @@ class LatestCompleteSnapshotTests(unittest.TestCase):
         self.assertEqual(calls, [friday])
 
     def test_fails_if_no_complete_day_is_available(self):
-        with self.assertRaisesRegex(RuntimeError, "No complete TWSE\+TPEx snapshot"):
+        with self.assertRaisesRegex(RuntimeError, "refusing to publish stale data"):
             fetch_latest_complete_quotes(
                 today=date(2026, 11, 11),
                 max_lookback_days=0,
