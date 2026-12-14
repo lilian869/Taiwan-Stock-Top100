@@ -8,16 +8,13 @@ on:
       - "src/**"
       - "tests/**"
       - "requirements.txt"
-  # Run earlier after the exchanges' daily closing data is expected to be available.
-  # Primary run: 10:00 UTC = 18:00 Taiwan time, Monday to Friday.
-  # Backup run: 10:30 UTC = 18:30 Taiwan time if the primary run was missed or delayed.
-  # The TWSE publishes daily quote data in scheduled after-market batches; the pipeline validates
-  # the snapshot and safely fails rather than publishing incomplete or stale data.
+  # Retry throughout the after-market publication window.
+  # UTC 10:00-12:00 = Taiwan 18:00-20:00, every 15 minutes on weekdays.
+  # A freshness guard below skips expensive work once today's snapshot is published.
   schedule:
-    - cron: "0 10 * * 1-5"
-    - cron: "30 10 * * 1-5"
-    - cron: "0 11 * * 1-5"
-    - cron: "30 11 * * 1-5"
+    - cron: "0,15,30,45 10 * * 1-5"
+    - cron: "0,15,30,45 11 * * 1-5"
+    - cron: "0 12 * * 1-5"
   # Manual recovery trigger added 2026-11-17 after checking the missed daily run.
   workflow_dispatch:
   # Manual recovery: a workflow-file commit on main also triggers this legacy pipeline.
@@ -34,13 +31,38 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Skip if today's Taiwan snapshot is already published
+        id: freshness
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
+          path = Path("docs/data/latest.json")
+          try:
+              payload = json.loads(path.read_text(encoding="utf-8"))
+              current = payload.get("date")
+              count = len(payload.get("top100", []))
+              fresh = current == today and payload.get("market_data_type") == "daily_close" and count == 100
+          except Exception:
+              fresh = False
+              current = "unavailable"
+          print(f"[INFO] Taiwan date={today}; published date={current}; fresh={fresh}")
+          with open("$GITHUB_OUTPUT", "a", encoding="utf-8") as output:
+              output.write(f"skip={'true' if fresh else 'false'}\\n")
+          PY
       - name: Set up Python
+        if: steps.freshness.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install dependencies
+        if: steps.freshness.outputs.skip != 'true'
         run: pip install -r requirements.txt
       - name: Check dashboard JavaScript syntax
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           python - <<'PY'
           import re
@@ -53,14 +75,19 @@ jobs:
           PY
           node --check /tmp/dashboard.js
       - name: Run unit tests
+        if: steps.freshness.outputs.skip != 'true'
         run: python -m unittest discover -s tests -v
       - name: Backfill 120 trading days when needed
+        if: steps.freshness.outputs.skip != 'true'
         run: python -m src.backfill --target-days 120
       - name: Collect daily market data
+        if: steps.freshness.outputs.skip != 'true'
         run: python -m src.pipeline
       - name: Validate published Top100 snapshot before commit
+        if: steps.freshness.outputs.skip != 'true'
         run: python -m src.validate_snapshot
       - name: Commit market snapshot and dashboard data
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
