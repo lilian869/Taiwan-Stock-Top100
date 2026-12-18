@@ -32,7 +32,12 @@ def fetch_latest_complete_quotes(
     session_factory: Callable | None = None,
     universe_fetch: Callable | None = None,
 ) -> tuple[list[dict], list[dict], str]:
-    """Fetch both markets for the required date; never silently publish an older snapshot."""
+    """Fetch the newest complete TWSE+TPEx trading-day snapshot.
+
+    Before today's close, on exchange holidays, or during delayed publication,
+    step back one calendar day at a time and accept only a fully validated
+    same-day snapshot from both markets. Never mix dates or publish partial data.
+    """
     if max_lookback_days < 0:
         raise ValueError("max_lookback_days must be >= 0")
 
@@ -47,33 +52,40 @@ def fetch_latest_complete_quotes(
     session = session_factory()
     universe = universe_fetch(session)
 
-    # A scheduled weekday run must publish that exact trading date. Falling
-    # back to an older date makes a stale website look successfully updated.
-    # Weekend invocations resolve to Friday; exchange holidays are deliberately
-    # fail-closed until an authoritative trading calendar is available.
-    trade_day = today
-    while trade_day.weekday() >= 5:
-        trade_day -= timedelta(days=1)
-
-    try:
-        raw_quotes = day_fetch(session, trade_day)
-        eligible_quotes = filter_quotes_by_universe(raw_quotes, universe)
-        listed_count = sum(row.get("market") == "上市" for row in eligible_quotes)
-        otc_count = sum(row.get("market") == "上櫃" for row in eligible_quotes)
-        if listed_count < MIN_LISTED_QUOTES or otc_count < MIN_OTC_QUOTES:
-            raise ValueError(
-                f"incomplete market coverage: listed={listed_count}, OTC={otc_count}"
+    failures: list[str] = []
+    for offset in range(max_lookback_days + 1):
+        trade_day = today - timedelta(days=offset)
+        if trade_day.weekday() >= 5:
+            continue
+        try:
+            raw_quotes = day_fetch(session, trade_day)
+            eligible_quotes = filter_quotes_by_universe(raw_quotes, universe)
+            listed_count = sum(row.get("market") == "上市" for row in eligible_quotes)
+            otc_count = sum(row.get("market") == "上櫃" for row in eligible_quotes)
+            if listed_count < MIN_LISTED_QUOTES or otc_count < MIN_OTC_QUOTES:
+                raise ValueError(
+                    f"incomplete market coverage: listed={listed_count}, OTC={otc_count}"
+                )
+            print(
+                f"[OK] latest complete dated snapshot={trade_day.isoformat()}; "
+                f"listed={listed_count}; OTC={otc_count}; eligible={len(eligible_quotes)}"
             )
-        print(
-            f"[OK] complete dated snapshot={trade_day.isoformat()}; "
-            f"listed={listed_count}; OTC={otc_count}; eligible={len(eligible_quotes)}"
-        )
-        return raw_quotes, eligible_quotes, trade_day.isoformat()
-    except Exception as exc:
-        raise RuntimeError(
-            f"Required snapshot {trade_day.isoformat()} is unavailable/incomplete; "
-            "refusing to publish stale data."
-        ) from exc
+            if offset:
+                print(
+                    f"[INFO] {today.isoformat()} not yet available; "
+                    f"using latest complete trading-day snapshot {trade_day.isoformat()}"
+                )
+            return raw_quotes, eligible_quotes, trade_day.isoformat()
+        except Exception as exc:
+            failures.append(f"{trade_day.isoformat()}: {exc}")
+            print(f"[WARN] snapshot unavailable for {trade_day.isoformat()}: {exc}")
+
+    detail = "; ".join(failures[-3:])
+    raise RuntimeError(
+        f"No complete TWSE+TPEx snapshot found within {max_lookback_days} "
+        f"calendar days from {today.isoformat()}; refusing to publish incomplete data. "
+        f"Recent failures: {detail}"
+    )
 
 
 def load_history() -> dict[str, list[dict]]:
