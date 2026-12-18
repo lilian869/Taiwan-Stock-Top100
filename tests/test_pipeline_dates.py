@@ -43,7 +43,7 @@ class LatestCompleteSnapshotTests(unittest.TestCase):
         self.assertEqual(len(eligible), 700)
         self.assertEqual(calls, [today])
 
-    def test_fails_when_required_date_is_not_published(self):
+    def test_falls_back_to_latest_complete_day_before_today_close(self):
         today = date(2026, 11, 11)
         previous = date(2026, 11, 10)
         calls = []
@@ -54,18 +54,20 @@ class LatestCompleteSnapshotTests(unittest.TestCase):
                 raise ValueError("today's official data is not published yet")
             return market_rows(day)
 
-        with self.assertRaisesRegex(RuntimeError, "refusing to publish stale data"):
-            fetch_latest_complete_quotes(
-                today=today,
-                max_lookback_days=2,
-                day_fetch=day_fetch,
-                session_factory=lambda: object(),
-                universe_fetch=lambda session: self.universe,
-            )
+        raw, eligible, trade_date = fetch_latest_complete_quotes(
+            today=today,
+            max_lookback_days=2,
+            day_fetch=day_fetch,
+            session_factory=lambda: object(),
+            universe_fetch=lambda session: self.universe,
+        )
 
-        self.assertEqual(calls, [today])
+        self.assertEqual(trade_date, previous.isoformat())
+        self.assertEqual(len(raw), 700)
+        self.assertEqual(len(eligible), 700)
+        self.assertEqual(calls, [today, previous])
 
-    def test_fails_on_incomplete_required_date_without_fallback(self):
+    def test_falls_back_when_today_has_incomplete_market_coverage(self):
         today = date(2026, 11, 11)
         previous = date(2026, 11, 10)
 
@@ -75,14 +77,15 @@ class LatestCompleteSnapshotTests(unittest.TestCase):
                 return rows[:600]  # only 100 OTC quotes
             return rows
 
-        with self.assertRaisesRegex(RuntimeError, "refusing to publish stale data"):
-            fetch_latest_complete_quotes(
-                today=today,
-                max_lookback_days=1,
-                day_fetch=day_fetch,
-                session_factory=lambda: object(),
-                universe_fetch=lambda session: self.universe,
-            )
+        _, eligible, trade_date = fetch_latest_complete_quotes(
+            today=today,
+            max_lookback_days=1,
+            day_fetch=day_fetch,
+            session_factory=lambda: object(),
+            universe_fetch=lambda session: self.universe,
+        )
+        self.assertEqual(trade_date, previous.isoformat())
+        self.assertEqual(len(eligible), 700)
 
     def test_skips_weekends(self):
         saturday = date(2026, 11, 14)
@@ -104,7 +107,7 @@ class LatestCompleteSnapshotTests(unittest.TestCase):
         self.assertEqual(trade_date, friday.isoformat())
         self.assertEqual(calls, [friday])
 
-    def test_fails_if_no_complete_day_is_available(self):
+    def test_fails_if_no_complete_day_is_available_within_lookback(self):
         with self.assertRaisesRegex(RuntimeError, "refusing to publish stale data"):
             fetch_latest_complete_quotes(
                 today=date(2026, 11, 11),
