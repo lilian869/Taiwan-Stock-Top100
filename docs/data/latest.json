@@ -707,6 +707,9 @@
       "close": 518.0,
       "change": -57.0,
       "transactions": 28205.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 568.6,
         "ma20": 533.4,
@@ -764,6 +767,9 @@
       "close": 88.6,
       "change": -8.0,
       "transactions": 19169.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 98.17999999999999,
         "ma20": 108.55,
@@ -791,6 +797,9 @@
       "close": 155.0,
       "change": -5.0,
       "transactions": 20708.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 147.4,
         "ma20": 109.67,
@@ -1658,6 +1667,9 @@
       "close": 46.8,
       "change": 3.8,
       "transactions": 12163.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 45.18,
         "ma20": 47.9525,
@@ -1715,6 +1727,9 @@
       "close": 52.7,
       "change": -4.5,
       "transactions": 12037.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 52.36,
         "ma20": 38.025,
@@ -1772,6 +1787,9 @@
       "close": 128.5,
       "change": -9.5,
       "transactions": 9602.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 135.1,
         "ma20": 134.225,
@@ -2099,6 +2117,9 @@
       "close": 19.2,
       "change": -0.95,
       "transactions": 6427.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 20.21,
         "ma20": 20.285,
@@ -2306,6 +2327,9 @@
       "close": 79.0,
       "change": -2.7,
       "transactions": 9790.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 74.53999999999999,
         "ma20": 61.69,
@@ -2333,6 +2357,9 @@
       "close": 338.0,
       "change": -4.0,
       "transactions": 8612.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 328.1,
         "ma20": 284.025,
@@ -2480,6 +2507,9 @@
       "close": 396.0,
       "change": 21.0,
       "transactions": 10324.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 363.4,
         "ma20": 290.6,
@@ -2537,6 +2567,9 @@
       "close": 56.0,
       "change": -4.7,
       "transactions": 7589.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 60.120000000000005,
         "ma20": 63.42,
@@ -2624,6 +2657,9 @@
       "close": 71.0,
       "change": -2.5,
       "transactions": 7022.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 67.62,
         "ma20": 55.99249999999999,
@@ -2801,6 +2837,9 @@
       "close": 143.0,
       "change": -5.0,
       "transactions": 4849.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 141.8,
         "ma20": 131.55,
@@ -2858,6 +2897,9 @@
       "close": 96.0,
       "change": 4.7,
       "transactions": 7691.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 95.24,
         "ma20": 73.435,
@@ -2885,6 +2927,9 @@
       "close": 231.5,
       "change": 13.5,
       "transactions": 7931.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 200.9,
         "ma20": 165.9,
@@ -2942,6 +2987,9 @@
       "close": 187.5,
       "change": 0.5,
       "transactions": 1407.0,
+      "pe": null,
+      "dividend_yield": null,
+      "pb": null,
       "technical": {
         "ma5": 185.8,
         "ma20": 179.65,
