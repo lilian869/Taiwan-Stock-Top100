@@ -18,6 +18,7 @@ on:
   # Manual recovery trigger added 2026-11-17 after checking the missed daily run.
   workflow_dispatch:
   # Manual recovery: a workflow-file commit on main also triggers this legacy pipeline.
+  # Operational retry requested 2026-12-24.
 permissions:
   contents: write
 concurrency:
