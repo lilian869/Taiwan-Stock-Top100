@@ -57,16 +57,48 @@ def create_session() -> requests.Session:
     return client
 
 
-def _get_json(url: str, session: requests.Session | None = None) -> Any:
+def _get_json(
+    url: str,
+    session: requests.Session | None = None,
+    *,
+    attempts: int = 3,
+    retry_delay: float = 1.0,
+) -> Any:
+    """Fetch JSON with a second, application-level retry for interrupted bodies.
+
+    urllib3 retries connection/read failures that occur before a response is
+    returned, but some chunked-body failures surface while requests consumes
+    the response. Retry those transient transport errors here as well.
+    """
+    if attempts < 1:
+        raise ValueError("attempts must be >= 1")
     client = session or create_session()
-    response = client.get(url, headers=HEADERS, timeout=(10, 60))
-    response.raise_for_status()
-    if not response.text.lstrip().startswith(("[", "{")):
-        raise ValueError(f"Expected JSON from {url}; received non-JSON response")
-    payload = response.json()
-    if isinstance(payload, dict) and payload.get("stat") not in (None, "OK"):
-        raise ValueError(f"Source returned non-OK status: {payload.get('stat')}")
-    return payload
+    last_error: requests.exceptions.RequestException | None = None
+    for attempt in range(attempts):
+        response = None
+        try:
+            response = client.get(url, headers=HEADERS, timeout=(10, 60))
+            response.raise_for_status()
+            if not response.text.lstrip().startswith(("[", "{")):
+                raise ValueError(f"Expected JSON from {url}; received non-JSON response")
+            payload = response.json()
+            if isinstance(payload, dict) and payload.get("stat") not in (None, "OK"):
+                raise ValueError(f"Source returned non-OK status: {payload.get('stat')}")
+            return payload
+        except requests.exceptions.RequestException as exc:
+            last_error = exc
+            if attempt + 1 >= attempts:
+                raise
+            print(
+                f"[WARN] transient market API transport error; retry "
+                f"{attempt + 2}/{attempts}: {url}: {exc}"
+            )
+            time.sleep(retry_delay * (2 ** attempt))
+        finally:
+            if response is not None:
+                response.close()
+    assert last_error is not None
+    raise last_error
 
 def _normalize(row: dict, market: str) -> dict | None:
     code = str(_pick(row, "Code", "證券代號", "代號", "股票代號", "SecuritiesCompanyCode") or "").strip()
