@@ -16,12 +16,13 @@ on:
       - "tests/**"
       - "requirements.txt"
   # Retry throughout the after-market publication window.
-  # UTC 10:00-12:00 = Taiwan 18:00-20:00, every 15 minutes on weekdays.
+  # Offset away from :00 to reduce GitHub Actions scheduler congestion.
+  # UTC 10:07-12:07 = Taiwan 18:07-20:07, every 15 minutes on weekdays.
   # A freshness guard below skips expensive work once today's snapshot is published.
   schedule:
-    - cron: "0,15,30,45 10 * * 1-5"
-    - cron: "0,15,30,45 11 * * 1-5"
-    - cron: "0 12 * * 1-5"
+    - cron: "7,22,37,52 10 * * 1-5"
+    - cron: "7,22,37,52 11 * * 1-5"
+    - cron: "7 12 * * 1-5"
   # Manual recovery trigger added 2026-11-17 after checking the missed daily run.
   workflow_dispatch:
   # Manual recovery: a workflow-file commit on main also triggers this legacy pipeline.
