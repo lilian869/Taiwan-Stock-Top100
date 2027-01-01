@@ -23,9 +23,9 @@
       "close": 30.65,
       "change": -0.85,
       "transactions": 25153.0,
-      "pe": 10.61,
-      "dividend_yield": 3.49,
-      "pb": 1.16
+      "pe": 10.32,
+      "dividend_yield": 3.59,
+      "pb": 1.13
     },
     {
       "code": "2886",
@@ -55,9 +55,9 @@
       "close": 22.8,
       "change": -0.2,
       "transactions": 18553.0,
-      "pe": 13.22,
-      "dividend_yield": 4.57,
-      "pb": 1.2
+      "pe": 13.1,
+      "dividend_yield": 4.61,
+      "pb": 1.19
     },
     {
       "code": "2890",
@@ -71,9 +71,9 @@
       "close": 32.6,
       "change": 0.15,
       "transactions": 26048.0,
-      "pe": 11.19,
-      "dividend_yield": 4.01,
-      "pb": 1.71
+      "pe": 11.24,
+      "dividend_yield": 3.99,
+      "pb": 1.72
     },
     {
       "code": "2892",
@@ -87,9 +87,9 @@
       "close": 32.4,
       "change": 0.05,
       "transactions": 47583.0,
-      "pe": 14.77,
-      "dividend_yield": 4.02,
-      "pb": 1.5
+      "pe": 14.79,
+      "dividend_yield": 4.01,
+      "pb": 1.51
     },
     {
       "code": "1303",
@@ -103,9 +103,9 @@
       "close": 181.5,
       "change": -12.5,
       "transactions": 66457.0,
-      "pe": 18.15,
-      "dividend_yield": 0.41,
-      "pb": 2.89
+      "pe": 16.98,
+      "dividend_yield": 0.44,
+      "pb": 2.7
     },
     {
       "code": "1802",
@@ -119,9 +119,9 @@
       "close": 51.6,
       "change": -0.3,
       "transactions": 38015.0,
-      "pe": 30.53,
+      "pe": 30.35,
       "dividend_yield": null,
-      "pb": 2.74
+      "pb": 2.72
     },
     {
       "code": "2891",
@@ -135,9 +135,9 @@
       "close": 57.9,
       "change": -0.4,
       "transactions": 16024.0,
-      "pe": 14.15,
-      "dividend_yield": 4.29,
-      "pb": 1.61
+      "pe": 14.05,
+      "dividend_yield": 4.32,
+      "pb": 1.6
     },
     {
       "code": "3704",
@@ -151,9 +151,9 @@
       "close": 57.3,
       "change": -1.5,
       "transactions": 38074.0,
-      "pe": 18.79,
-      "dividend_yield": 0.68,
-      "pb": 1.9
+      "pe": 18.31,
+      "dividend_yield": 0.7,
+      "pb": 1.85
     },
     {
       "code": "2303",
@@ -167,9 +167,9 @@
       "close": 83.0,
       "change": -1.0,
       "transactions": 30183.0,
-      "pe": 12.41,
-      "dividend_yield": 3.11,
-      "pb": 2.24
+      "pe": 12.26,
+      "dividend_yield": 3.14,
+      "pb": 2.21
     },
     {
       "code": "6182",
@@ -199,9 +199,9 @@
       "close": 207.5,
       "change": 4.0,
       "transactions": 53220.0,
-      "pe": 66.72,
+      "pe": 68.03,
       "dividend_yield": 0.23,
-      "pb": 5.84
+      "pb": 5.96
     },
     {
       "code": "2883",
@@ -215,9 +215,9 @@
       "close": 27.85,
       "change": -1.45,
       "transactions": 17102.0,
-      "pe": 10.89,
-      "dividend_yield": 3.41,
-      "pb": 1.08
+      "pe": 10.35,
+      "dividend_yield": 3.59,
+      "pb": 1.03
     },
     {
       "code": "2618",
@@ -231,9 +231,9 @@
       "close": 48.8,
       "change": 1.3,
       "transactions": 18040.0,
-      "pe": 9.65,
-      "dividend_yield": 4.21,
-      "pb": 1.74
+      "pe": 9.92,
+      "dividend_yield": 4.1,
+      "pb": 1.79
     },
     {
       "code": "2885",
@@ -247,9 +247,9 @@
       "close": 58.2,
       "change": -1.2,
       "transactions": 11408.0,
-      "pe": 12.72,
-      "dividend_yield": 3.7,
-      "pb": 2.02
+      "pe": 12.46,
+      "dividend_yield": 3.78,
+      "pb": 1.98
     },
     {
       "code": "2610",
@@ -263,9 +263,9 @@
       "close": 22.1,
       "change": 0.95,
       "transactions": 12375.0,
-      "pe": 8.85,
-      "dividend_yield": 3.83,
-      "pb": 1.24
+      "pe": 9.25,
+      "dividend_yield": 3.67,
+      "pb": 1.3
     },
     {
       "code": "6285",
@@ -279,9 +279,9 @@
       "close": 288.0,
       "change": 16.5,
       "transactions": 44710.0,
-      "pe": 22.48,
-      "dividend_yield": 1.58,
-      "pb": 3.39
+      "pe": 23.84,
+      "dividend_yield": 1.49,
+      "pb": 3.59
     },
     {
       "code": "3481",
@@ -295,9 +295,9 @@
       "close": 30.05,
       "change": -0.85,
       "transactions": 17274.0,
-      "pe": 17.86,
-      "dividend_yield": 3.24,
-      "pb": 1.06
+      "pe": 17.37,
+      "dividend_yield": 3.33,
+      "pb": 1.03
     },
     {
       "code": "2344",
@@ -311,9 +311,9 @@
       "close": 98.0,
       "change": -3.5,
       "transactions": 27096.0,
-      "pe": 6.54,
-      "dividend_yield": 0.49,
-      "pb": 2.2
+      "pe": 6.31,
+      "dividend_yield": 0.51,
+      "pb": 2.13
     },
     {
       "code": "2353",
@@ -327,9 +327,9 @@
       "close": 31.15,
       "change": 0.5,
       "transactions": 22792.0,
-      "pe": 15.17,
-      "dividend_yield": 4.24,
-      "pb": 1.15
+      "pe": 15.42,
+      "dividend_yield": 4.17,
+      "pb": 1.17
     },
     {
       "code": "2881",
@@ -343,9 +343,9 @@
       "close": 127.0,
       "change": -1.0,
       "transactions": 8811.0,
-      "pe": 12.7,
-      "dividend_yield": 3.32,
-      "pb": 1.49
+      "pe": 12.6,
+      "dividend_yield": 3.35,
+      "pb": 1.48
     },
     {
       "code": "9945",
@@ -359,9 +359,9 @@
       "close": 26.25,
       "change": -0.35,
       "transactions": 11628.0,
-      "pe": 4.31,
-      "dividend_yield": 4.14,
-      "pb": 0.41
+      "pe": 4.25,
+      "dividend_yield": 4.19,
+      "pb": 0.4
     },
     {
       "code": "3029",
@@ -375,9 +375,9 @@
       "close": 194.0,
       "change": 9.5,
       "transactions": 36944.0,
-      "pe": 24.67,
-      "dividend_yield": 2.98,
-      "pb": 5.46
+      "pe": 25.94,
+      "dividend_yield": 2.84,
+      "pb": 5.74
     },
     {
       "code": "2884",
@@ -391,8 +391,8 @@
       "close": 36.9,
       "change": 0.05,
       "transactions": 9409.0,
-      "pe": 16.02,
-      "dividend_yield": 3.8,
+      "pe": 16.04,
+      "dividend_yield": 3.79,
       "pb": 1.87
     },
     {
@@ -407,9 +407,9 @@
       "close": 69.0,
       "change": 4.0,
       "transactions": 27138.0,
-      "pe": 47.79,
-      "dividend_yield": 1.54,
-      "pb": 3.59
+      "pe": 50.74,
+      "dividend_yield": 1.45,
+      "pb": 3.81
     },
     {
       "code": "2409",
@@ -423,9 +423,9 @@
       "close": 21.2,
       "change": -0.3,
       "transactions": 13252.0,
-      "pe": 268.75,
-      "dividend_yield": 1.86,
-      "pb": 1.07
+      "pe": 265.0,
+      "dividend_yield": 1.89,
+      "pb": 1.05
     },
     {
       "code": "1605",
@@ -439,9 +439,9 @@
       "close": 30.6,
       "change": 1.0,
       "transactions": 13402.0,
-      "pe": 6.09,
-      "dividend_yield": 1.69,
-      "pb": 0.63
+      "pe": 6.3,
+      "dividend_yield": 1.63,
+      "pb": 0.65
     },
     {
       "code": "4540",
@@ -455,9 +455,9 @@
       "close": 81.1,
       "change": 7.3,
       "transactions": 24051.0,
-      "pe": 50.9,
+      "pe": 55.93,
       "dividend_yield": null,
-      "pb": 2.37
+      "pb": 2.6
     },
     {
       "code": "3037",
@@ -471,9 +471,9 @@
       "close": 627.0,
       "change": -4.0,
       "transactions": 37439.0,
-      "pe": 32.66,
-      "dividend_yield": 0.31,
-      "pb": 5.83
+      "pe": 32.45,
+      "dividend_yield": 0.32,
+      "pb": 5.79
     },
     {
       "code": "2880",
@@ -487,9 +487,9 @@
       "close": 35.45,
       "change": -0.55,
       "transactions": 12957.0,
-      "pe": 15.38,
-      "dividend_yield": 4.03,
-      "pb": 2.01
+      "pe": 15.15,
+      "dividend_yield": 4.09,
+      "pb": 1.98
     },
     {
       "code": "5490",
@@ -519,9 +519,9 @@
       "close": 183.0,
       "change": -3.0,
       "transactions": 22478.0,
-      "pe": 30.79,
-      "dividend_yield": 1.51,
-      "pb": 3.84
+      "pe": 30.3,
+      "dividend_yield": 1.53,
+      "pb": 3.78
     },
     {
       "code": "2359",
@@ -535,9 +535,9 @@
       "close": 124.5,
       "change": 1.5,
       "transactions": 20131.0,
-      "pe": 20.36,
-      "dividend_yield": 0.81,
-      "pb": 3.26
+      "pe": 20.61,
+      "dividend_yield": 0.8,
+      "pb": 3.3
     },
     {
       "code": "6245",
@@ -583,9 +583,9 @@
       "close": 60.9,
       "change": 4.8,
       "transactions": 18010.0,
-      "pe": 22.17,
-      "dividend_yield": 1.39,
-      "pb": 2.78
+      "pe": 24.07,
+      "dividend_yield": 1.28,
+      "pb": 3.02
     },
     {
       "code": "2408",
@@ -599,9 +599,9 @@
       "close": 272.5,
       "change": -11.0,
       "transactions": 22269.0,
-      "pe": 5.59,
-      "dividend_yield": 0.48,
-      "pb": 2.38
+      "pe": 5.37,
+      "dividend_yield": 0.5,
+      "pb": 2.29
     },
     {
       "code": "2603",
@@ -615,8 +615,8 @@
       "close": 271.0,
       "change": 1.5,
       "transactions": 12649.0,
-      "pe": 7.34,
-      "dividend_yield": 5.94,
+      "pe": 7.38,
+      "dividend_yield": 5.9,
       "pb": 0.96
     },
     {
@@ -631,9 +631,9 @@
       "close": 158.5,
       "change": 10.0,
       "transactions": 18311.0,
-      "pe": 14.63,
-      "dividend_yield": 5.72,
-      "pb": 3.17
+      "pe": 15.62,
+      "dividend_yield": 5.36,
+      "pb": 3.39
     },
     {
       "code": "1536",
@@ -649,7 +649,7 @@
       "transactions": 9903.0,
       "pe": null,
       "dividend_yield": null,
-      "pb": 1.82
+      "pb": 2.0
     },
     {
       "code": "6416",
@@ -663,9 +663,9 @@
       "close": 227.0,
       "change": 6.5,
       "transactions": 21287.0,
-      "pe": 32.47,
-      "dividend_yield": 1.27,
-      "pb": 4.27
+      "pe": 33.43,
+      "dividend_yield": 1.23,
+      "pb": 4.39
     },
     {
       "code": "4906",
@@ -679,9 +679,9 @@
       "close": 38.45,
       "change": 0.95,
       "transactions": 12932.0,
-      "pe": 1250.0,
-      "dividend_yield": 1.25,
-      "pb": 1.51
+      "pe": 1281.67,
+      "dividend_yield": 1.22,
+      "pb": 1.55
     },
     {
       "code": "3715",
@@ -696,8 +696,8 @@
       "change": 6.0,
       "transactions": 15565.0,
       "pe": null,
-      "dividend_yield": 0.69,
-      "pb": 4.25
+      "dividend_yield": 0.66,
+      "pb": 4.41
     },
     {
       "code": "6488",
@@ -727,9 +727,9 @@
       "close": 94.4,
       "change": -0.3,
       "transactions": 8780.0,
-      "pe": 11.12,
-      "dividend_yield": 3.7,
-      "pb": 1.35
+      "pe": 11.08,
+      "dividend_yield": 3.71,
+      "pb": 1.34
     },
     {
       "code": "2049",
@@ -743,9 +743,9 @@
       "close": 396.5,
       "change": 10.5,
       "transactions": 21395.0,
-      "pe": 43.76,
-      "dividend_yield": 0.52,
-      "pb": 3.36
+      "pe": 44.95,
+      "dividend_yield": 0.5,
+      "pb": 3.45
     },
     {
       "code": "2355",
@@ -759,9 +759,9 @@
       "close": 59.0,
       "change": 1.4,
       "transactions": 14166.0,
-      "pe": 18.82,
-      "dividend_yield": 1.74,
-      "pb": 1.26
+      "pe": 19.28,
+      "dividend_yield": 1.69,
+      "pb": 1.29
     },
     {
       "code": "6770",
@@ -775,7 +775,7 @@
       "close": 47.75,
       "change": -0.15,
       "transactions": 12794.0,
-      "pe": 9.68,
+      "pe": 9.65,
       "dividend_yield": null,
       "pb": 1.68
     },
@@ -823,9 +823,9 @@
       "close": 393.5,
       "change": -2.0,
       "transactions": 18869.0,
-      "pe": 42.62,
-      "dividend_yield": 0.38,
-      "pb": 4.44
+      "pe": 42.4,
+      "dividend_yield": 0.39,
+      "pb": 4.42
     },
     {
       "code": "5483",
@@ -855,9 +855,9 @@
       "close": 2150.0,
       "change": -25.0,
       "transactions": 48953.0,
-      "pe": 22.14,
-      "dividend_yield": 1.01,
-      "pb": 8.06
+      "pe": 21.88,
+      "dividend_yield": 1.02,
+      "pb": 7.97
     },
     {
       "code": "6505",
@@ -871,9 +871,9 @@
       "close": 79.3,
       "change": -2.8,
       "transactions": 14135.0,
-      "pe": 10.77,
-      "dividend_yield": 1.46,
-      "pb": 1.42
+      "pe": 10.41,
+      "dividend_yield": 1.51,
+      "pb": 1.37
     },
     {
       "code": "2317",
@@ -887,8 +887,8 @@
       "close": 224.5,
       "change": -1.0,
       "transactions": 14002.0,
-      "pe": 13.64,
-      "dividend_yield": 3.18,
+      "pe": 13.58,
+      "dividend_yield": 3.19,
       "pb": 1.6
     },
     {
@@ -903,9 +903,9 @@
       "close": 62.7,
       "change": -0.4,
       "transactions": 14701.0,
-      "pe": 18.61,
-      "dividend_yield": 3.15,
-      "pb": 2.31
+      "pe": 18.5,
+      "dividend_yield": 3.17,
+      "pb": 2.3
     },
     {
       "code": "1326",
@@ -919,9 +919,9 @@
       "close": 60.3,
       "change": -3.5,
       "transactions": 11267.0,
-      "pe": 21.41,
-      "dividend_yield": 0.94,
-      "pb": 0.62
+      "pe": 20.23,
+      "dividend_yield": 1.0,
+      "pb": 0.59
     },
     {
       "code": "4979",
@@ -951,9 +951,9 @@
       "close": 255.5,
       "change": 23.0,
       "transactions": 16311.0,
-      "pe": 25.11,
-      "dividend_yield": 3.35,
-      "pb": 6.89
+      "pe": 27.59,
+      "dividend_yield": 3.05,
+      "pb": 7.57
     },
     {
       "code": "6221",
@@ -983,9 +983,9 @@
       "close": 139.0,
       "change": 1.5,
       "transactions": 12113.0,
-      "pe": 24.34,
-      "dividend_yield": 0.87,
-      "pb": 3.93
+      "pe": 24.6,
+      "dividend_yield": 0.86,
+      "pb": 3.98
     },
     {
       "code": "2542",
@@ -999,9 +999,9 @@
       "close": 36.5,
       "change": -1.0,
       "transactions": 10402.0,
-      "pe": 7.53,
-      "dividend_yield": 10.67,
-      "pb": 1.51
+      "pe": 7.33,
+      "dividend_yield": 10.96,
+      "pb": 1.47
     },
     {
       "code": "3016",
@@ -1015,9 +1015,9 @@
       "close": 78.3,
       "change": 0.6,
       "transactions": 12026.0,
-      "pe": 40.26,
+      "pe": 40.57,
       "dividend_yield": 0.64,
-      "pb": 3.91
+      "pb": 3.94
     },
     {
       "code": "4576",
@@ -1031,9 +1031,9 @@
       "close": 317.5,
       "change": 14.5,
       "transactions": 17481.0,
-      "pe": 62.86,
-      "dividend_yield": 0.26,
-      "pb": 8.0
+      "pe": 65.87,
+      "dividend_yield": 0.25,
+      "pb": 8.39
     },
     {
       "code": "6148",
@@ -1063,9 +1063,9 @@
       "close": 89.1,
       "change": 0.5,
       "transactions": 14510.0,
-      "pe": 5.66,
-      "dividend_yield": 4.11,
-      "pb": 1.43
+      "pe": 5.69,
+      "dividend_yield": 4.09,
+      "pb": 1.44
     },
     {
       "code": "1416",
@@ -1079,9 +1079,9 @@
       "close": 14.95,
       "change": -0.15,
       "transactions": 6727.0,
-      "pe": 13.02,
-      "dividend_yield": 3.77,
-      "pb": 0.6
+      "pe": 12.89,
+      "dividend_yield": 3.81,
+      "pb": 0.59
     },
     {
       "code": "2834",
@@ -1095,8 +1095,8 @@
       "close": 15.4,
       "change": -0.05,
       "transactions": 4965.0,
-      "pe": 11.53,
-      "dividend_yield": 6.47,
+      "pe": 11.49,
+      "dividend_yield": 6.49,
       "pb": 1.01
     },
     {
@@ -1111,9 +1111,9 @@
       "close": 73.3,
       "change": -1.8,
       "transactions": 7174.0,
-      "pe": 8.63,
-      "dividend_yield": 5.59,
-      "pb": 1.35
+      "pe": 8.43,
+      "dividend_yield": 5.73,
+      "pb": 1.32
     },
     {
       "code": "8234",
@@ -1143,9 +1143,9 @@
       "close": 229.5,
       "change": 3.5,
       "transactions": 12468.0,
-      "pe": 23.11,
-      "dividend_yield": 2.21,
-      "pb": 5.26
+      "pe": 23.47,
+      "dividend_yield": 2.18,
+      "pb": 5.34
     },
     {
       "code": "3231",
@@ -1159,9 +1159,9 @@
       "close": 150.5,
       "change": 1.0,
       "transactions": 7453.0,
-      "pe": 10.05,
-      "dividend_yield": 3.68,
-      "pb": 1.92
+      "pe": 10.11,
+      "dividend_yield": 3.65,
+      "pb": 1.94
     },
     {
       "code": "3163",
@@ -1191,9 +1191,9 @@
       "close": 53.7,
       "change": 4.8,
       "transactions": 7833.0,
-      "pe": 20.38,
-      "dividend_yield": 3.37,
-      "pb": 2.13
+      "pe": 22.38,
+      "dividend_yield": 3.07,
+      "pb": 2.33
     },
     {
       "code": "5880",
@@ -1207,9 +1207,9 @@
       "close": 24.15,
       "change": -0.3,
       "transactions": 5492.0,
-      "pe": 15.88,
-      "dividend_yield": 4.29,
-      "pb": 1.34
+      "pe": 15.68,
+      "dividend_yield": 4.35,
+      "pb": 1.32
     },
     {
       "code": "2845",
@@ -1223,9 +1223,9 @@
       "close": 11.35,
       "change": -0.05,
       "transactions": 3167.0,
-      "pe": 11.29,
-      "dividend_yield": 5.53,
-      "pb": 0.78
+      "pe": 11.24,
+      "dividend_yield": 5.55,
+      "pb": 0.77
     },
     {
       "code": "2324",
@@ -1239,8 +1239,8 @@
       "close": 26.2,
       "change": -0.25,
       "transactions": 5428.0,
-      "pe": 12.66,
-      "dividend_yield": 4.16,
+      "pe": 12.54,
+      "dividend_yield": 4.2,
       "pb": 0.82
     },
     {
@@ -1271,9 +1271,9 @@
       "close": 110.5,
       "change": 10.0,
       "transactions": 7803.0,
-      "pe": 20.1,
-      "dividend_yield": 3.29,
-      "pb": 5.08
+      "pe": 22.1,
+      "dividend_yield": 3.0,
+      "pb": 5.59
     },
     {
       "code": "3036",
@@ -1287,9 +1287,9 @@
       "close": 200.5,
       "change": -6.5,
       "transactions": 36522.0,
-      "pe": 8.92,
-      "dividend_yield": 3.77,
-      "pb": 1.87
+      "pe": 8.64,
+      "dividend_yield": 3.89,
+      "pb": 1.81
     },
     {
       "code": "1402",
@@ -1303,8 +1303,8 @@
       "close": 26.3,
       "change": 0.15,
       "transactions": 3539.0,
-      "pe": 12.28,
-      "dividend_yield": 4.78,
+      "pe": 12.35,
+      "dividend_yield": 4.75,
       "pb": 0.59
     },
     {
@@ -1319,9 +1319,9 @@
       "close": 309.0,
       "change": 8.0,
       "transactions": 9962.0,
-      "pe": 4.3,
-      "dividend_yield": 3.91,
-      "pb": 2.86
+      "pe": 4.41,
+      "dividend_yield": 3.81,
+      "pb": 2.93
     },
     {
       "code": "2332",
@@ -1337,7 +1337,7 @@
       "transactions": 5377.0,
       "pe": null,
       "dividend_yield": null,
-      "pb": 1.45
+      "pb": 1.46
     },
     {
       "code": "2337",
@@ -1351,9 +1351,9 @@
       "close": 60.5,
       "change": -0.8,
       "transactions": 8224.0,
-      "pe": 6.03,
+      "pe": 5.95,
       "dividend_yield": null,
-      "pb": 1.66
+      "pb": 1.64
     },
     {
       "code": "5347",
@@ -1383,8 +1383,8 @@
       "close": 62.7,
       "change": 0.2,
       "transactions": 7051.0,
-      "pe": 7.79,
-      "dividend_yield": 3.2,
+      "pe": 7.82,
+      "dividend_yield": 3.19,
       "pb": 0.63
     },
     {
@@ -1431,9 +1431,9 @@
       "close": 17.2,
       "change": -0.2,
       "transactions": 4338.0,
-      "pe": 435.0,
-      "dividend_yield": 0.86,
-      "pb": 0.88
+      "pe": 430.0,
+      "dividend_yield": 0.87,
+      "pb": 0.87
     },
     {
       "code": "2379",
@@ -1447,9 +1447,9 @@
       "close": 959.0,
       "change": 42.0,
       "transactions": 24369.0,
-      "pe": 31.7,
-      "dividend_yield": 2.73,
-      "pb": 8.64
+      "pe": 33.15,
+      "dividend_yield": 2.61,
+      "pb": 9.04
     },
     {
       "code": "3022",
@@ -1463,9 +1463,9 @@
       "close": 111.0,
       "change": 10.0,
       "transactions": 9996.0,
-      "pe": 12.88,
-      "dividend_yield": 3.47,
-      "pb": 1.5
+      "pe": 14.16,
+      "dividend_yield": 3.15,
+      "pb": 1.65
     },
     {
       "code": "6213",
@@ -1479,9 +1479,9 @@
       "close": 421.0,
       "change": -11.0,
       "transactions": 13598.0,
-      "pe": 30.92,
-      "dividend_yield": 0.69,
-      "pb": 6.06
+      "pe": 30.14,
+      "dividend_yield": 0.71,
+      "pb": 5.91
     },
     {
       "code": "3596",
@@ -1495,9 +1495,9 @@
       "close": 226.0,
       "change": 20.5,
       "transactions": 8660.0,
-      "pe": 15.76,
-      "dividend_yield": 4.38,
-      "pb": 2.63
+      "pe": 17.33,
+      "dividend_yield": 3.98,
+      "pb": 2.89
     },
     {
       "code": "4938",
@@ -1511,9 +1511,9 @@
       "close": 92.4,
       "change": -2.1,
       "transactions": 12437.0,
-      "pe": 16.52,
-      "dividend_yield": 4.24,
-      "pb": 1.14
+      "pe": 16.15,
+      "dividend_yield": 4.34,
+      "pb": 1.12
     },
     {
       "code": "2453",
@@ -1527,9 +1527,9 @@
       "close": 67.9,
       "change": 1.1,
       "transactions": 9060.0,
-      "pe": 20.12,
-      "dividend_yield": 4.19,
-      "pb": 2.99
+      "pe": 20.45,
+      "dividend_yield": 4.12,
+      "pb": 3.04
     },
     {
       "code": "6443",
@@ -1545,7 +1545,7 @@
       "transactions": 7099.0,
       "pe": null,
       "dividend_yield": null,
-      "pb": 4.69
+      "pb": 4.91
     },
     {
       "code": "3691",
@@ -1575,9 +1575,9 @@
       "close": 198.0,
       "change": -1.0,
       "transactions": 9972.0,
-      "pe": 176.11,
-      "dividend_yield": 0.5,
-      "pb": 3.16
+      "pe": 175.22,
+      "dividend_yield": 0.51,
+      "pb": 3.14
     },
     {
       "code": "2412",
@@ -1591,9 +1591,9 @@
       "close": 174.5,
       "change": -0.5,
       "transactions": 13985.0,
-      "pe": 32.11,
-      "dividend_yield": 2.97,
-      "pb": 3.59
+      "pe": 32.02,
+      "dividend_yield": 2.98,
+      "pb": 3.58
     },
     {
       "code": "3051",
@@ -1607,9 +1607,9 @@
       "close": 26.8,
       "change": -0.8,
       "transactions": 6968.0,
-      "pe": 13.87,
-      "dividend_yield": 1.81,
-      "pb": 1.72
+      "pe": 13.47,
+      "dividend_yield": 1.87,
+      "pb": 1.67
     },
     {
       "code": "8099",
